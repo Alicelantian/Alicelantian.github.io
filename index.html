@@ -261,6 +261,14 @@
         .form-status.err{ background:#3d1515; color:#f3b8b8; border-color:#7a3434; }
       }
 
+
+      /* before/after illustration */
+      .compare-fig{ margin:0; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:18px; }
+      .compare-fig svg{ width:100%; height:auto; display:block; }
+      .compare-fig figcaption{ color:var(--ink-soft); font-size:.95rem; margin-top:10px; }
+      .illus-tag{ display:inline-block; font:700 .8rem "Barlow",sans-serif; letter-spacing:.08em; background:var(--amber-soft); color:var(--amber-ink); border-radius:6px; padding:3px 8px; margin-right:6px; }
+      .req-note{ background:var(--amber-soft); color:var(--amber-ink); border-radius:10px; padding:10px 14px; font-size:.95rem; font-weight:600; margin:0 0 16px; }
+
       footer{ background:var(--navy); color:#b9cdd8; padding:34px 0 40px; font-size:.97rem; }
       footer .wrap{ display:flex; flex-wrap:wrap; gap:10px 30px; justify-content:space-between; align-items:center; }
       footer strong{ color:#fff; font-family:"Barlow Condensed",sans-serif; font-size:1.3rem; letter-spacing:.03em; text-transform:uppercase; }
@@ -461,6 +469,62 @@
       </div>
     </section>
 
+
+    <!-- BEFORE / AFTER (ILLUSTRATION, not a customer photo) -->
+    <section style="padding-top:0" aria-labelledby="ba-h">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="ba-h">Before &amp; after a chip repair</h2>
+          <p>Resin fills the break and is cured hard, so the glass is sealed and the cracks stop growing. A repaired chip looks much fainter — though a small mark can remain, and every chip is different.</p>
+        </div>
+        <figure class="compare-fig">
+          <svg viewBox="0 0 800 360" role="img" aria-labelledby="ba-t ba-d">
+            <title id="ba-t">Illustration: a windshield chip before and after repair</title>
+            <desc id="ba-d">Drawing, not a photo. Left: a star-shaped chip with cracks running out from the impact point. Right: the same spot after resin repair, now a faint small mark with the cracks sealed.</desc>
+            <defs>
+              <linearGradient id="baGlass" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#cfe3ee"/><stop offset="1" stop-color="#9fbccc"/>
+              </linearGradient>
+            </defs>
+            <g>
+              <rect x="10" y="40" width="370" height="290" rx="14" fill="url(#baGlass)"/>
+              <rect x="420" y="40" width="370" height="290" rx="14" fill="url(#baGlass)"/>
+              <path d="M30 300 L120 60" stroke="#ffffff" stroke-opacity=".35" stroke-width="10"/>
+              <path d="M440 300 L530 60" stroke="#ffffff" stroke-opacity=".35" stroke-width="10"/>
+            </g>
+            <!-- BEFORE: star break -->
+            <g stroke="#26343d" stroke-linecap="round" fill="none">
+              <path d="M195 185 L140 140 M195 185 L262 150 M195 185 L250 245 M195 185 L150 248 M195 185 L118 196 M195 185 L205 108" stroke-width="2.6"/>
+              <path d="M140 140 L122 128 M262 150 L282 146 M250 245 L262 262 M205 108 L203 92" stroke-width="1.6"/>
+            </g>
+            <circle cx="195" cy="185" r="15" fill="#26343d" fill-opacity=".8"/>
+            <circle cx="195" cy="185" r="26" fill="none" stroke="#26343d" stroke-opacity=".45" stroke-width="3"/>
+            <!-- AFTER: sealed, faint -->
+            <g stroke="#26343d" stroke-opacity=".16" stroke-linecap="round" fill="none" stroke-width="2">
+              <path d="M605 185 L575 160 M605 185 L640 166 M605 185 L633 218 M605 185 L580 220 M605 185 L610 150"/>
+            </g>
+            <circle cx="605" cy="185" r="8" fill="#26343d" fill-opacity=".22"/>
+            <!-- labels -->
+            <g font-family="Barlow Condensed, Barlow, sans-serif" font-weight="700">
+              <rect x="10" y="0" width="120" height="30" rx="6" fill="#12242f"/>
+              <text x="70" y="21" font-size="18" fill="#ffffff" text-anchor="middle">BEFORE</text>
+              <rect x="420" y="0" width="120" height="30" rx="6" fill="#f2a007"/>
+              <text x="480" y="21" font-size="18" fill="#1c1503" text-anchor="middle">AFTER</text>
+              <rect x="252" y="50" width="118" height="24" rx="5" fill="#fdf0d3"/>
+              <text x="311" y="67" font-size="14" fill="#7a4d00" text-anchor="middle">ILLUSTRATION</text>
+              <rect x="662" y="50" width="118" height="24" rx="5" fill="#fdf0d3"/>
+              <text x="721" y="67" font-size="14" fill="#7a4d00" text-anchor="middle">ILLUSTRATION</text>
+            </g>
+            <g font-family="Barlow, sans-serif" font-size="16" fill="#15222d">
+              <text x="30" y="318">Star break — cracks spreading out</text>
+              <text x="440" y="318">Resin-filled — sealed, much fainter</text>
+            </g>
+          </svg>
+          <figcaption><span class="illus-tag">ILLUSTRATION</span>A drawing to show what a repair does — not a photo of a customer's car. Real results vary with the size, age and type of the chip. Send Alice a photo of yours for an honest answer.</figcaption>
+        </figure>
+      </div>
+    </section>
+
     <!-- AREAS -->
     <section class="areas" aria-labelledby="areas-h">
       <div class="wrap">
@@ -528,7 +592,7 @@
       <div class="wrap">
         <div class="sec-head">
           <h2 id="book-h">Book a repair</h2>
-          <p>Call, text or email — or fill in the form below and send your request straight from this page.</p>
+          <p>Call, text or email — or fill in the form below to send a repair request. Alice confirms every appointment herself.</p>
         </div>
         <div class="book-grid">
           <div>
@@ -566,6 +630,7 @@
           <form class="book" id="bookForm">
             <h3>Request an appointment</h3>
             <p>Tell Alice about your car and the chip. She replies to every request herself.</p>
+            <p class="req-note">This sends a request — it is not a confirmed appointment yet. Alice will call or text you to confirm the time.</p>
             <div class="frow">
               <div class="field">
                 <label for="f-name">Your name</label>
@@ -598,7 +663,7 @@
             </div>
             <div class="frow">
               <div class="field">
-                <label for="f-time">Preferred time (11 AM – 6 PM)</label>
+                <label for="f-time">Preferred time (11 AM – 6 PM, not yet confirmed)</label>
                 <input id="f-time" name="time" type="text" placeholder="e.g. Tomorrow around 1 PM" />
               </div>
               <div class="field">
@@ -714,7 +779,7 @@
           'Preferred time': v('f-time') || '(flexible, 11 AM – 6 PM)',
           'Chip size': v('f-chip') || 'Not sure',
           'Notes': v('f-notes') || '—',
-          '_subject': 'Rock chip repair request — ' + v('f-car'),
+          '_subject': 'Rock chip repair REQUEST (please confirm with customer) — ' + v('f-car'),
           '_template': 'table',
           '_captcha': 'false',
           '_honey': ''
@@ -731,7 +796,7 @@
           return res.json().catch(function () { return null; }).then(function (data) {
             if (res.ok && data && (data.success === true || data.success === 'true')) {
               status.className = 'form-status show ok';
-              status.textContent = 'Request received — Alice will contact you to confirm your time.';
+              status.textContent = 'Request received — this is not a confirmed appointment yet. Alice will call or text you to confirm a time.';
               form.reset();
             } else {
               throw new Error('send failed');
